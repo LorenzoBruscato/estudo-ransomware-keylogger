@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Chaves e logs gerados pelos scripts (Não subir para o GitHub)
+*.key
+log.txt
+
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais (caso use)
+venv/
+env/
+.env
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
