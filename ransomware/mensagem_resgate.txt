@@ -1,0 +1,24 @@
+== Mensagem de Resgate (Estilo WannaCry) ==
+
+Ooops, seus arquivos foram criptografados!
+
+O que aconteceu com meu computador?
+Seus arquivos importantes estão criptografados.
+Muitos dos seus documentos, fotos, vídeos, bancos de dados e outros arquivos não estão mais acessíveis porque foram criptografados. Talvez você esteja procurando uma maneira de recuperar seus arquivos, mas não perca seu tempo. Ninguém pode recuperar seus arquivos sem o nosso serviço de descriptografia.
+
+Posso recuperar meus arquivos?
+Claro. Nós garantimos que você pode recuperar todos os seus arquivos com segurança e facilidade. Mas você não tem muito tempo.
+Você pode descriptografar alguns dos seus arquivos de graça. Tente agora clicando em <Decrypt>.
+Mas se você quiser descriptografar todos os seus arquivos, precisará pagar.
+Você tem apenas 3 dias para enviar o pagamento. Depois disso, o preço dobrará. Além disso, se você não pagar em 7 dias, não poderá mais recuperar seus arquivos para sempre.
+Teremos eventos gratuitos para usuários que são tão pobres que não conseguiram pagar em 6 meses.
+
+Como eu pago?
+O pagamento é aceito apenas em Bitcoin. Para mais informações, clique em <Sobre o bitcoin>.
+Por favor, verifique o preço atual do Bitcoin e compre alguns bitcoins. Para mais informações, clique em <Como comprar bitcoins>.
+E envie a quantia correta para o endereço especificado nesta janela.
+Após o seu pagamento, clique em <Verificar Pagamento>. Melhor horário para verificar: 9:00 - 11:00 GMT
+De segunda a sexta-feira
+
+Envie o equivalente a $300 em bitcoin para este endereço:
+teste_da_silva@gmail.com
