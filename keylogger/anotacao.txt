@@ -1,0 +1,16 @@
+O keylloger.py vai rodar em segundo plano com o objetivo de:
+1 - Captura tudo o que o usuario digitar
+2 - Salvar o que o usuario digitar em um arquivo .txt
+3 - Mostrar o que ele digitou em uma lista sequencial
+
+O keylloger.pyw vai rodar em segundo plano com o objetivo de:
+1 - Captura tudo o que o usuario digitar
+2 - Salvar o que o usuario digitar em um arquivo .txt
+3 - Mostrar o que ele digitou em uma lista sequencial
+4 - Não mostrar para o usuario a sua execução ao iniciar
+
+O keylloger_email.py vai rodar em segundo plano com o objetivo de:
+1 - Captura tudo o que o usuario digitar
+2 - Armazaena tudo o que o que o usuario digitou em memoria
+3 - Agenda um envio dos dados coletados via SMTP para um email de destino
+4 - Limpar a memoria depois de cada envio
