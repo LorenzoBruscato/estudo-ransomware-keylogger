@@ -4,6 +4,14 @@ Este repositório documenta o projeto da DIO "Simulando um Malware de Captura de
 
 ---
 
+# ⚠️ Observação
+
+1. Não altere este código para fins maliciosos.
+2. Não rode na sua máquina principal.
+3. Não me responsabilizo por uso indevido do código.
+
+---
+
 # 🛠️ Tecnologias Utilizadas
 *   **Python 3**
 *   `cryptography.fernet` (Criptografia simétrica para o Ransomware)
@@ -12,11 +20,7 @@ Este repositório documenta o projeto da DIO "Simulando um Malware de Captura de
 *   `threading` (Execução de tarefas em segundo plano)
 
 ---
-# ⚠️ Observação
 
-Não altere este código para fins maliciosos ou afins! Todo o conteúdo aqui presente tem como único objetivo o aprendizado e a compreensão de medidas de defesa.
-
----
 # 🔒 1. Simulação de Ransomware
 
 O script `ransomware.py` criptografa os dados e cria uma mensagem de resgate. Já o `descriptografar.py` foi feito para reverter a execução e restaurar os arquivos.
@@ -125,19 +129,65 @@ Executei o script e digitei uma anotação no bloco de notas. As imagens abaixo 
 
 ---
 
-# 🛡️ 3. Defesa e Prevenção
+# 🚨 3. Como detectar
+
+## Ransomware
+
+- Arquivos renomeados em massa com extensões estranhas (`.locked`, `.enc`, `.crypt`).
+- Nota de resgate: `README.txt`, `HOW_TO_DECRYPT`, `!README!`.
+- Pico de I/O de disco e CPU em processo desconhecido.
+
+> Nem sempre o executável terá um nome suspeito. Um ransomware pode utilizar nomes aleatórios ou imitar arquivos e processos legítimos do sistema operacional.
+
+## Keylogger
+
+- Processo pequeno com CPU constante.
+- Drivers de teclado desconhecidos ou duplicados.
+- Persistência estranha (Run keys, tarefas agendadas, serviços).
+- Arquivo de log oculto crescendo em `%APPDATA%` ou `/tmp`.
+- **Onde olhar:** Autoruns e Process Explorer (Windows), `lsof /dev/input/*` e `lsmod` (Linux).
+
+> Assim como ransomwares, keyloggers podem utilizar nomes aparentemente legítimos, para enganar os usuarios.
+
+---
+
+# 🛡️ 4. Defesa e Prevenção
 
 Para nos protegermos contra essas ameaças, algumas medidas são essenciais:
 
 **Contra Ransomware:**
+
 *   **Backups Offline:** Manter cópias de segurança em locais desconectados da rede.
 *   **Antivírus e EDR:** Ferramentas que detectam comportamentos anômalos, como a alteração em massa de arquivos.
 *   **Evitar clicar ou baixar arquivos desconhecidos:** Não executar arquivos cuja origem você desconhece ou que tenham sido enviados por remetentes suspeitos (e-mail, WhatsApp, sites, etc.).
 
 **Contra Keylogger:**
+
 *   **Antivírus e Firewall:** Ajudam a bloquear scripts maliciosos e a saída de dados não autorizados.
 *   **Autenticação Multifator (MFA):** Garante uma validação de identidade fora do sistema comprometido pelo keylogger (ex: celular).
  
+---
+
+# 5. Casos famosos
+
+## Ransomware WannaCry (2017)
+
+O WannaCry é um ransomware com comportamento de worm (cryptoworm) que atingiu mais de 200 mil computadores em cerca de 150 países em maio de 2017, criptografando arquivos em sistemas Microsoft Windows e exigindo resgate em bitcoin.
+
+> Cryptoworm é a combinação de ransomware e worm.
+> 
+> Ele criptografa os dados como um ransomware convencional, mas também consegue se replicar e se espalhar sozinho pela rede da vítima, infectando outros computadores.
+
+Fonte: [Cloudflare – WannaCry Ransomware](https://www.cloudflare.com/pt-br/learning/security/ransomware/wannacry-ransomware/)
+
+
+## Keylogger DarkHotel (2014)
+
+DarkHotel é um grupo de ciberespionagem que infectou redes Wi-Fi de hotéis de luxo na Ásia para capturar dados de executivos e autoridades de alto escalão em viagem de negócios.
+
+Fonte: [Kaspersky – DarkHotel: campanha de espionagem em hotéis de luxo da Ásia](https://www.kaspersky.com.br/blog/darkhotel-campanha-de-espionagem-em-hoteis-de-luxo-da-asia/4342/)
+
+
 ---
 
 # 📚 Referências
@@ -151,13 +201,13 @@ Para nos protegermos contra essas ameaças, algumas medidas são essenciais:
 
 # ⚙️ Como executar este projeto
 
-### 1. Clone o repositório
+## 1. Clone o repositório
 
 ```bash
 git clone https://github.com/LorenzoBruscato/simulacao-ransomware-keylogger.git
 ```
 
-### 2. Acesse a pasta do projeto
+## 2. Acesse a pasta do projeto
 
 **Linux:**
 ```bash
@@ -169,7 +219,7 @@ cd simulacao-ransomware-keylogger
 cd simulacao-ransomware-keylogger
 ```
 
-### 3. Instale as dependências
+## 3. Instale as dependências
 
 **Linux:**
 ```bash
@@ -181,7 +231,7 @@ python3 -m pip install -r requirements.txt
 py -m pip install -r requirements.txt
 ```
 
-### 4. Execute os scripts
+## 4. Execute os scripts
 
 **Linux:**
 ```bash
